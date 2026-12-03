@@ -1,0 +1,4 @@
+NEX DESIGN V10 SEO強化版
+既存NetlifyプロジェクトのDeploysから解凍したフォルダを再アップロードしてください。公開後、フォーム送信・通知・返信先を再確認してください。Google Search Consoleでサイト所有権を確認し、sitemap.xmlを送信してください。独自ドメインへ移行する際はcanonical、OGP、構造化データ、robots.txt、sitemap.xmlのURLを変更してください。
+
+V12: 美容室デモに送信なしの簡易予約フォームを追加。実際の予約受付には店舗向け通知設定と動作確認が必要です。
